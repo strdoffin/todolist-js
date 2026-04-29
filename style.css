@@ -1,0 +1,51 @@
+h1{
+    text-align: center;
+}
+#input-todo{
+    width: 200px;
+    height: 20px;
+}
+#add-button{
+    padding: 5px;
+    width: 60px;
+    background-color: green;
+    color: white;
+}
+.head-container{
+    width: 500px;
+    border: 2px solid black;
+    padding: 20px 50px 50px 50px ;
+}
+.input-section{
+    width: 500px;
+}
+.input-container{
+    display: flex;
+    justify-content: center;
+    gap: 10px;
+}
+.container {
+    display: flex;
+    justify-content: center;
+}
+#todos{
+    display: flex;
+    justify-content: center;
+    flex-direction: column;
+    margin-left: 5px;
+}
+.todo{
+    margin-top: 25px;
+    padding: 0px 50px 0px 50px;
+    width: 400px;
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    font-size:20px;
+    gap:10px;
+    border: 2px solid black;
+}
+
+input,p,button{
+    margin-left: 5px;
+}
